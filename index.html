@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murce Glow - Perawatan Handbody Berkilau</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #E75480
+            color: #E75480
+        }
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            color: #ff6b6b;
+            font-size: 2.5em;
+            margin: 0;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff6b6b;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1920x600?text=Murce+Glow+Handbody+Care') no-repeat center/cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero h2 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        .section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .product {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 300px;
+            margin: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .product:hover {
+            transform: translateY(-10px);
+        }
+        .product img {
+            width: 100%;
+            border-radius: 10px 10px 0 0;
+        }
+        .product h3 {
+            margin: 15px 0;
+            color: #ff6b6b;
+        }
+        .contact {
+            background: #ff6b6b;
+            color: white;
+            text-align: center;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2em; }
+            .products { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Murce Glow</h1>
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#products">Produk</a>
+            <a href="#about">Tentang</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div>
+            <h2>Selamat Datang di Murce Glow</h2>
+            <p>Produk perawatan handbody yang membuat kulit Anda berkilau alami.</p>
+            <a href="#products" style="background: #ff6b6b; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Lihat Produk</a>
+        </div>
+    </section>
+
+    <section id="products" class="section">
+        <h2 style="text-align: center; color: #ff6b6b;">Produk Unggulan</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Lotion+Glow" alt="Lotion Handbody">
+                <h3>Lotion Handbody Glow</h3>
+                <p>Melembapkan dan memberikan kilau instan pada tangan dan tubuh Anda.</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Scrub+Glow" alt="Scrub Handbody">
+                <h3>Scrub Handbody Glow</h3>
+                <p>Ekfoliasi lembut untuk kulit halus dan bersinar.</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Oil+Glow" alt="Oil Handbody">
+                <h3>Oil Handbody Glow</h3>
+                <p>Minyak alami untuk nutrisi mendalam dan cahaya kulit.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 style="text-align: center; color: #ff6b6b;">Tentang Murce Glow</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto;">Murce Glow adalah merek perawatan handbody yang berkomitmen untuk memberikan produk alami, efektif, dan ramah lingkungan. Kami menggunakan bahan-bahan premium untuk membuat kulit Anda terasa lembut, sehat, dan berkilau setiap hari.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+        <h2>Hubungi Kami</h2>
+        <p>Email: info@murceglow.com | Telepon: +62 123 456 789</p>
+        <p>Ikuti kami di Instagram: @murceglow</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Murce Glow. Semua hak dilindungi.</p>
+    </footer>
+
+    <script>
+        // Script sederhana untuk smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
